@@ -1,0 +1,11 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(uv run:*)",
+      "WebSearch",
+      "Bash(where openclaw:*)",
+      "Bash(openclaw:*)",
+      "Bash(cp:*)"
+    ]
+  }
+}
